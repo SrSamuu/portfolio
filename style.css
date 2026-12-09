@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: #1c2430;
+  background: #f6f7f9;
+}
+
+.container { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+header { background: #14213d; color: #fff; padding: 48px 0 32px; }
+header h1 { margin: 0 0 8px; font-size: 2rem; }
+.subtitulo { margin: 0 0 24px; color: #c3cede; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+nav a { color: #fff; text-decoration: none; border-bottom: 1px solid transparent; }
+nav a:hover { border-bottom-color: #fff; }
+
+main { padding: 8px 0 40px; }
+section { background: #fff; border: 1px solid #e3e6eb; border-radius: 8px; padding: 24px; margin-top: 24px; }
+h2 { margin-top: 0; color: #14213d; }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.tags span {
+  background: #e8eef7; color: #14213d;
+  padding: 4px 12px; border-radius: 999px; font-size: 0.9rem;
+}
+
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.cartao { border: 1px solid #e3e6eb; border-radius: 8px; padding: 20px; background: #fbfcfd; }
+.cartao h3 { margin-top: 0; color: #14213d; }
+.tecnologias { color: #5a6b80; font-size: 0.9rem; }
+.cartao a { color: #1d4ed8; font-weight: 600; text-decoration: none; }
+.cartao a:hover { text-decoration: underline; }
+
+#contato a { color: #1d4ed8; }
+#botao-copiar {
+  margin-top: 12px; padding: 10px 18px; border: 1px solid #14213d;
+  border-radius: 6px; background: #14213d; color: #fff;
+  font-size: 1rem; cursor: pointer;
+}
+#botao-copiar:hover { background: #1e3258; }
+#aviso-copiado { color: #166534; margin-top: 8px; }
+
+footer { padding: 24px 0 32px; color: #5a6b80; font-size: 0.9rem; }
+
+@media (max-width: 600px) {
+  header { padding: 32px 0 24px; }
+  header h1 { font-size: 1.6rem; }
+  section { padding: 18px; }
+}
